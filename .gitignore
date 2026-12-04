@@ -1,0 +1,6 @@
+# Compiled binaries (extensionless) and debug symbols
+day-*/*
+!day-*/*.cpp
+!day-*/*.h
+!day-*/*.txt
+*.dSYM/
