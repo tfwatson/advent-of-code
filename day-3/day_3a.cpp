@@ -57,5 +57,6 @@ int main()
         // Move onto next row
         ++row;
     }
+    file.close();
     std::cout << "Number of squares in input: " << numSquares << std::endl;
 }
